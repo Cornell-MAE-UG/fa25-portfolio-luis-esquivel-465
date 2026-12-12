@@ -7,7 +7,7 @@ title: Luis Esquivel
 
 ![Profile Picture]({{ "assets/images/profile-pic.jpg" | relative_url }}){: class="profile-image"}
 
-My name is {{ Luis Esquivel }}, and I am a senior studying Mechanical Engineering at Cornell University, graduating in 2027. I'm most interested in the physical side of engineering: taking a design from analysis and CAD all the way to something that gets built, tested, and improved. My coursework has focused on fluid mechanics, heat transfer, and electric vehicle systems, and I enjoy projects where theory has to hold up against real-world data.
+My name is Luis Esquivel, and I am a senior studying Mechanical Engineering at Cornell University, graduating in 2027. I'm most interested in the physical side of engineering: taking a design from analysis and CAD all the way to something that gets built, tested, and improved. My coursework has focused on fluid mechanics, heat transfer, and electric vehicle systems, and I enjoy projects where theory has to hold up against real-world data.
 
 Outside the classroom, I'm a member of CUSail, Cornell's autonomous sailboat team, where I work on the mechanical subteam. My current project is the keel design for a transatlantic sailboat: I ran a trade study comparing keel and skeg configurations for a roughly 2-meter hull, which led us to a bulb fin keel, and I use SolidWorks to model the hull and appendages. Through projects like an autonomous competition robot and wind turbine and heat transfer experiments in lab, I've built hands-on experience with manufacturing, iterative prototyping, and experimental analysis.
 
