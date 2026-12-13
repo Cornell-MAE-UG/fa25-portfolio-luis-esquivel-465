@@ -3,7 +3,7 @@ layout: project
 title: Electric Tea Kettle Thermodynamic Analysis
 description: Multi-page thermodynamics project analyzing energy flows, efficiencies, and transient heating behavior in an electric tea kettle.
 technologies: [Thermodynamics, Energy Balances, Heat Transfer]
-image: /assets/images/tea-kettle-thumbnail.png  
+image: /assets/images/tea-kettle-thumbnail.jpg  
 permalink: /projects/2025-tea-kettle/
 ---
 
