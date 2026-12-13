@@ -3,7 +3,7 @@ layout: project
 title: Hand Mixer System Dynamics Analysis
 description: System modeling, dissection, and dynamic characterization of a mechanical hand mixer.
 technologies: [System Dynamics, MATLAB, Mechanical Design, Modeling]
-image: /assets/images/hand-mixer-thumbnail.png
+image: /assets/images/hand-mixer-thumbnail.jpeg
 permalink: /projects/2025-hand-mixer/
 ---
 
