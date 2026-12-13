@@ -5,7 +5,7 @@ permalink: /cv/
 ---
 ## Curriculum Vitae
 
-[Download my CV](https://raw.githubusercontent.com/Cornell-MAE-UG/fa25-portfolio-luis-esquivel-465/main/assets/CV.pdf)
+[Download my CV](https://raw.githubusercontent.com/Cornell-MAE-UG/fa25-portfolio-luis-esquivel-465/main/assets/Luis_Esquivel_Resume_2026.pdf)
 
 
 **Email:** [lme59@cornell.edu](mailto:lme59@cornell.edu) | | | **Phone:** (347) 874-1557 | | | **Location:** Staten Island, NY | | | **LinkedIn:** [linkedin.com/in/luis-m-esquivel](https://www.linkedin.com/in/luis-m-esquivel)
