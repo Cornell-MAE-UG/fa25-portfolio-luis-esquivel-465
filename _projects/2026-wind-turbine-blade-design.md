@@ -17,10 +17,10 @@ We picked a cambered **NACA 4412** airfoil because it generates more lift than a
 ### Testing Summary
 We tested the rotor at 4, 4.5, and 5 m/s. At each speed, we started the rotor spinning freely and raised the magnetic brake torque in small steps until the rotor stalled, recording torque, rotation rate, and wind speed after the readings settled at each step. From this data we calculated power, tip speed ratio, and power coefficient. The rotor met every safety and geometry constraint and produced a peak of **0.42 W at 5 m/s** (about 1,800 rpm), with C<sub>P</sub> peaking at 0.07 near λ ≈ 7. That peak was lower than our model predicted and sat at a higher tip speed ratio than our design point. From this we concluded that our 10° design angle of attack was too high for the low-Reynolds-number flow over the blade (the measured optimum corresponds to about 7°) and that XFOIL's predictions were optimistic in this regime. For a second iteration, we would use experimental low-Reynolds-number airfoil data, adjust the blade pitch toward 7°, and add tip and hub loss corrections.
 
-![Predicted vs measured power coefficient]({{ "/assets/images/blade-design-cp-comparison.png" | relative_url }}){: style="width: 75%"}
+![Predicted vs measured power coefficient]({{ "/assets/images/blade-design-cp-comparison.png" | relative_url }}){: style="width: 90%"}
 *Left: power coefficient predicted by our BEM model. Right: power coefficient measured in the wind tunnel. The measured peak shifted to a higher tip speed ratio, which points to the design angle of attack being too high.*
 
-![Measured power vs rotation rate]({{ "/assets/images/blade-design-measured-power.png" | relative_url }}){: style="width: 75%"}
+![Measured power vs rotation rate]({{ "/assets/images/blade-design-measured-power.png" | relative_url }}){: style="width: 85%"}
 *Measured power vs rotation rate at 4, 4.5, and 5 m/s. The broad, flat peaks show the rotor's output changes little with small changes in RPM.*
 
 ### My Contribution
