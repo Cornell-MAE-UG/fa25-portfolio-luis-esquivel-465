@@ -3,7 +3,7 @@ layout: project
 title: "Engineering Ethics Case Study: The Boeing 737 MAX and MCAS"
 description: A structured ethical analysis of the Boeing 737 MAX crashes using the Luegenbiehl framework, examining sensor design, disclosure to pilots, and delegated certification through the ASME Code of Ethics.
 technologies: [Engineering Ethics, ASME Code of Ethics, Luegenbiehl Framework, Aircraft Certification, Safety Assessment, Systems Thinking, Technical Writing]
-image: /assets/images/boeing-737-max-ethics.png
+image: /assets/images/boeing-737-max-ethics.jpg
 permalink: /projects/2026-boeing-737-max-ethics/
 ---
 
