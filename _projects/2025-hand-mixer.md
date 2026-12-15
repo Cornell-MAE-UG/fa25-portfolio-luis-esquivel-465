@@ -7,6 +7,8 @@ image: /assets/images/hand-mixer-thumbnail.jpeg
 permalink: /projects/2025-hand-mixer/
 ---
 
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+
 For this System Dynamics project, I performed a complete mechanical dissection and dynamic analysis of a commercial hand mixer. The objective was to identify internal components, extract their functional relationships, build a mathematical model of the drivetrain, and validate it using measured rotational speed data.
 
 👉 **[Download Full System Dynamics Report (PDF)]({{ "/assets/Hand_Mixer_Project.pdf" | relative_url }})**
@@ -35,36 +37,35 @@ The hand mixer contains several key dynamic elements:
 - **Switching mechanism** → discrete speed increments  
 - **Housing constraints** → fixed supports and bearings  
 
-
 ---
 
 ## Mathematical Modeling
 
 A dynamic model was developed using Newton’s laws for rotational systems:
 
-\[
-J \dot{\omega} + b\omega + \tau_\text{load} = \tau_\text{motor}
-\]
+$$
+J \dot{\omega} + b\omega + \tau_{\text{load}} = \tau_{\text{motor}}
+$$
 
 Where:
 
-- \(J\) = equivalent rotational inertia (motor + gears + beaters)  
-- \(b\) = viscous damping coefficient  
-- \(\omega\) = output shaft rotational speed  
-- \(\tau_\text{load}\) = torque from fluid drag  
-- \(\tau_\text{motor}\) = motor torque mapped from input voltage  
+- $$J$$ = equivalent rotational inertia (motor + gears + beaters)  
+- $$b$$ = viscous damping coefficient  
+- $$\omega$$ = output shaft rotational speed  
+- $$\tau_{\text{load}}$$ = torque from fluid drag  
+- $$\tau_{\text{motor}}$$ = motor torque mapped from input voltage  
 
 Gear ratios were computed from tooth counts, allowing transformation between motor shaft speed and beater speed:
 
-\[
-\omega_\text{out} = \frac{\omega_\text{motor}}{N}
-\]
+$$
+\omega_{\text{out}} = \frac{\omega_{\text{motor}}}{N}
+$$
 
-where \(N\) is the total speed reduction.
+where $$N$$ is the total speed reduction.
 
 Static and dynamic tests were performed to estimate:
 
-- Motor constant \(K_t\)  
+- Motor constant $$K_t$$  
 - Damping coefficient  
 - Equivalent inertia  
 - Load torque at different speeds  
@@ -75,9 +76,9 @@ Static and dynamic tests were performed to estimate:
 
 Velocity data was captured using a **750 fps high-speed camera** and analyzed frame-by-frame. Playback at 20 fps required a conversion factor:
 
-\[
-t_\text{actual} = \frac{750}{20} t_\text{playback}
-\]
+$$
+t_{\text{actual}} = \frac{20}{750}\, t_{\text{playback}}
+$$
 
 The measured transient speed curves were compared to the model, showing strong agreement at medium and high mixer settings.
 
@@ -95,7 +96,7 @@ Key experimental results include:
 | Aspect                      | Result |
 |----------------------------|--------|
 | Gear reduction ratio       | Determined from tooth counts |
-| Motor constant \(K_t\)    | Estimated experimentally |
+| Motor constant $$K_t$$     | Estimated experimentally |
 | Final mixer speed (setting 5) | ~1,450 RPM |
 | Damping ratio              | Low (<0.1), resulting in lightly damped exponential behavior |
 | Model accuracy             | Within ~5–10% of measured values |
@@ -105,4 +106,3 @@ The analysis successfully tied physical dissection to formal system modeling, de
 ---
 
 To see all diagrams, derivations, MATLAB scripts, and the full analysis, download the full PDF above.
-
