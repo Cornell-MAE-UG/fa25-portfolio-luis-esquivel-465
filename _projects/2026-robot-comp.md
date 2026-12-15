@@ -42,4 +42,4 @@ Additionally, the project improved my understanding of:
 - Finished competition play with a 3–4 record and neutral block differential 
 
 ## Project File
-[View Full Robot Competition Report](/assets/MAE3780_Robot_Report.pdf)
+[View Full Robot Competition Report](https://raw.githubusercontent.com/Cornell-MAE-UG/fa25-portfolio-luis-esquivel-465/main/assets/MAE3780_Robot_Report.pdf)
